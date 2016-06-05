@@ -13,7 +13,9 @@ Java is compiled to bytecode that is executed in a virtual machine, the JVM. The
 Types
 -----
 
-At compile time every variable and every expression has a known type. The types limit what values an expression can produce and the operations on those values. (The language is __statically typed__ and __strongly typed__.)
+At compile time every variable and every expression has a known type. The types limit what values an expression can produce and the operations on those values. 
+
+The language is __statically typed__ and __strongly typed__.
 
 There are two kinds of values: __primitive values__ and __reference values__.
 

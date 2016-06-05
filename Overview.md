@@ -1,7 +1,3 @@
-
-Overview
-========
-
 Java is a general-purpose, object-oriented programming language. The project that later became Java was first initiated in 1991, and released to the public as Java 1.0 in 1995.
 
 Some of the principles that guided the creation of the languange are:

@@ -1,8 +1,8 @@
-The primitive types are the __numeric types__ and the `boolean` type.
+The primitive types are the _numeric types_ and the `boolean` type.
 
 Note: `boolean` is not a numeric type.
 
-The numeric types are the __integral types__ and the __floating-point types__.
+The __numeric types__ are the _integral types_ and the _floating-point types_.
 
 The integral types are
 
@@ -19,7 +19,7 @@ The floating-point types are
 - `double` (64-bit IEEE 754).
 
 
-Integral types
+Integral Types
 --------------
 
 The value ranges are for
@@ -37,14 +37,14 @@ If an integer operation has at least one `long` operand, then the operation is p
 Integer operators don't indicate overflow.
 
 
-Floating-point types
+Floating-point Types
 --------------------
 
 IEEE 754 includes
 
-* __positive and negative zero__ values,
-* __positive and negative infinite__ values, and
-* __not-a-number__ (NaN) values.
+* positive and negative zero values,
+* positive and negative infinite values, and
+* not-a-number (NaN) values.
 
 Floating-point literals represent `float` values if they carry the suffix `f` or `F`, otherwise they represent `double` values. A `double` literal may not be assigned to a `float` variable.
 
